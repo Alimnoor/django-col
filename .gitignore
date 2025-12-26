@@ -1,0 +1,52 @@
+# =========================
+# Node / Next.js
+# =========================
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/*.log
+
+# =========================
+# Environment / Secrets
+# =========================
+**/.env
+**/.env.*
+**/*.secret
+**/*.key
+
+# =========================
+# Python / Django
+# =========================
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/*.pyd
+**/.Python
+**/venv/
+**/.venv/
+**/env/
+**/.env/
+**/pip-log.txt
+**/pip-delete-this-directory.txt
+**/poetry.lock
+**/Pipfile.lock
+
+# Django specific
+**/db.sqlite3
+**/staticfiles/
+**/media/
+**/local_settings.py
+
+# =========================
+# IDE / Editor
+# =========================
+**/.vscode/
+**/.idea/
+**/*.swp
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db

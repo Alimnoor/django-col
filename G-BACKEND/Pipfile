@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+pillow = "*"
+psycopg2-binary = "*"
+phonenumbers = "*"
+python-decouple = "*"
+django-filter = "*"
+django-cors-headers = "*"
+requests = "*"
+itsdangerous = "*"
+mysqlclient = "*"
+djangorestframework = "*"
+djangorestframework-simplejwt = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
